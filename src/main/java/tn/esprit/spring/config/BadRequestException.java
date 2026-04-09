@@ -1,4 +1,4 @@
-package tn.esprit.spring.backend.config;
+package tn.esprit.spring.config;
 
 public class BadRequestException extends RuntimeException {
     public BadRequestException(String message) {

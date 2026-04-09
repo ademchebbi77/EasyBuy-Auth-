@@ -1,4 +1,4 @@
-package tn.esprit.spring.backend.config;
+package tn.esprit.spring.config;
 
 import lombok.Data;
 
